@@ -1,4 +1,4 @@
-# Setting priors in GradVI
+# Priors in GradVI
 
 GradVI can be used with a wide range of prior distributions.
 It is designed to obtain the prior family as an input module from the user.
@@ -7,7 +7,9 @@ They can use one of the priors already provided with the software,
 or they can define their own choice of prior.
 
 ## Using prior distributions
-In our software, we provide the following prior distributions.
+In our software, we have already implemented a few prior distributions.
+In the following, we discuss how to use those prior distributions 
+nd the available options.
 
 ### Adaptive Shrinkage (Ash)
 The adaptive shrinkage (ash) prior was introduced by Matthew Stephens in
